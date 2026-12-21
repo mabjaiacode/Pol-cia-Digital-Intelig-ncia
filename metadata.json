@@ -1,0 +1,6 @@
+{
+  "name": "Polícia Digital & Inteligência — Maputo",
+  "description": "Prova de Conceito (PoC) offline-first para gestão de ocorrências, triagem de BO, inteligência territorial e apoio a patrulhas no Município de Maputo. Todos os dados são fictícios e armazenados localmente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

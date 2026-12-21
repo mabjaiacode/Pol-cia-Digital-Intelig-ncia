@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "name": "Polícia Digital & Inteligência — Maputo",
+  "short_name": "PDI Maputo",
+  "description": "Prova de Conceito offline-first para gestão de ocorrências, triagem de BO, inteligência territorial e apoio a patrulhas em Maputo.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0F172A",
+  "background_color": "#F8FAFC",
+  "lang": "pt-MZ",
+  "categories": ["government", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
